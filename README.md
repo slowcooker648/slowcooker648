@@ -20,7 +20,7 @@
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="./assets/projects-bento-dark.svg" />
     <source media="(prefers-color-scheme: light)" srcset="./assets/projects-bento-light.svg" />
-    <img alt="02 JiraiRadar (Private) — Local-first J-fashion deal radar & shared taste ML; 03 Pillowfort QA Loop — Autonomous multi-agent build and playtest harness for Hollowroot Clash and Mushroom Game" src="./assets/projects-bento-dark.svg" width="100%" />
+    <img alt="02 JiraiRadar (Private) — Local-first J-fashion deal radar & shared taste ML; 03 Pillowfort QA Loop — Autonomous multi-agent build and playtest harness for Hollowroot Clash and Spore Knight Arena" src="./assets/projects-bento-dark.svg" width="100%" />
   </picture>
 </p>
 

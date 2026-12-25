@@ -399,9 +399,9 @@ def render_projects_bento(theme_name: str, t: dict[str, str]) -> str:
         244,
         [
             ("Agents", "sage"),
-            ("Browser QA", "neutral"),
+            ("QA Loop", "neutral"),
             ("Hollowroot Clash", "neutral"),
-            ("Mushroom Game", "neutral"),
+            ("Spore Knight Arena", "neutral"),
         ],
         t,
         gap=6,
@@ -417,7 +417,7 @@ def render_projects_bento(theme_name: str, t: dict[str, str]) -> str:
         "Discord alerts with Watch, Pass & label checks",
     ]
     qa_bullets = [
-        "Targets both Hollowroot Clash & Mushroom Game",
+        "Targets Hollowroot Clash & Spore Knight Arena",
         "Controller dispatches parallel browser QA agents",
         "Audits gameplay, frame hitches & 360–1440px UI",
         "Merges real playtests into ranked fix rounds",

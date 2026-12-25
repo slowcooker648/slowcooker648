@@ -73,7 +73,7 @@
   <line x1="472" y1="118" x2="856" y2="118" stroke="#e3e8ef" stroke-width="1"/>
 
   <circle cx="476" cy="138" r="2.2" fill="#1a7a52"/>
-  <text x="488" y="142" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" fill="#4d5764">Targets both Hollowroot Clash &amp; Mushroom Game</text>
+  <text x="488" y="142" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" fill="#4d5764">Targets Hollowroot Clash &amp; Spore Knight Arena</text>
   <circle cx="476" cy="163" r="2.2" fill="#1a7a52"/>
   <text x="488" y="167" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" fill="#4d5764">Controller dispatches parallel browser QA agents</text>
   <circle cx="476" cy="188" r="2.2" fill="#1a7a52"/>
@@ -82,10 +82,10 @@
   <text x="488" y="217" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" fill="#4d5764">Merges real playtests into ranked fix rounds</text>
   <rect x="472" y="244" width="53.6" height="23" rx="6" fill="#e7f6ee" stroke="#b5dfc9" stroke-width="1"/>
   <text x="498.8" y="258.9" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="10" font-weight="500" fill="#1a7a52">Agents</text>
-  <rect x="531.6" y="244" width="78.0" height="23" rx="6" fill="#eef2f6" stroke="#d4dce6" stroke-width="1"/>
-  <text x="570.6" y="258.9" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="10" font-weight="500" fill="#38424f">Browser QA</text>
-  <rect x="615.6" y="244" width="114.6" height="23" rx="6" fill="#eef2f6" stroke="#d4dce6" stroke-width="1"/>
-  <text x="672.9" y="258.9" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="10" font-weight="500" fill="#38424f">Hollowroot Clash</text>
-  <rect x="736.2" y="244" width="96.3" height="23" rx="6" fill="#eef2f6" stroke="#d4dce6" stroke-width="1"/>
-  <text x="784.4" y="258.9" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="10" font-weight="500" fill="#38424f">Mushroom Game</text>
+  <rect x="531.6" y="244" width="59.7" height="23" rx="6" fill="#eef2f6" stroke="#d4dce6" stroke-width="1"/>
+  <text x="561.5" y="258.9" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="10" font-weight="500" fill="#38424f">QA Loop</text>
+  <rect x="597.3" y="244" width="114.6" height="23" rx="6" fill="#eef2f6" stroke="#d4dce6" stroke-width="1"/>
+  <text x="654.6" y="258.9" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="10" font-weight="500" fill="#38424f">Hollowroot Clash</text>
+  <rect x="717.9" y="244" width="126.8" height="23" rx="6" fill="#eef2f6" stroke="#d4dce6" stroke-width="1"/>
+  <text x="781.3" y="258.9" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="10" font-weight="500" fill="#38424f">Spore Knight Arena</text>
 </svg>
