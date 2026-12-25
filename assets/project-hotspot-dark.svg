@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="262" viewBox="0 0 880 262" role="img" aria-label="Selected Works — 01 OneClickHotspot Public Repository Showcase">
+  <defs>
+    <clipPath id="hotspot-dark-clip">
+      <rect x="0.5" y="28.5" width="879" height="233" rx="16"/>
+    </clipPath>
+    <radialGradient id="hotspot-dark-glow" cx="12%" cy="10%" r="55%">
+      <stop offset="0%" stop-color="#6ca8f7" stop-opacity="0.11"/>
+      <stop offset="100%" stop-color="#6ca8f7" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <!-- Section header -->
+  <text x="2" y="14" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="10.5" font-weight="600" letter-spacing="1.1" fill="#6e7887">SELECTED WORKS  //  01–03</text>
+  <line x1="202" y1="10.5" x2="879" y2="10.5" stroke="#222935" stroke-width="1"/>
+
+  <g clip-path="url(#hotspot-dark-clip)">
+    <rect x="0.5" y="28.5" width="879" height="233" rx="16" fill="#121720"/>
+    <rect x="0" y="28" width="880" height="234" fill="url(#hotspot-dark-glow)"/>
+    <rect x="28" y="28.5" width="76" height="2.5" fill="#6ca8f7"/>
+  </g>
+  <rect x="0.5" y="28.5" width="879" height="233" rx="16" fill="none" stroke="#262e3a" stroke-width="1"/>
+
+  <!-- Eyebrow bar -->
+  <text x="28" y="60" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="10.5" font-weight="700" fill="#6ca8f7">01</text>
+  <text x="48" y="60" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="10.5" letter-spacing="0.8" fill="#6e7887">·  PUBLIC REPOSITORY</text>
+  <rect x="204" y="46" width="52.6" height="21" rx="6" fill="#162337" stroke="#2b4973" stroke-width="1"/>
+  <text x="230.3" y="59.9" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="10" font-weight="500" fill="#6ca8f7">v1.3.9</text>
+  <rect x="262.6" y="46" width="34.3" height="21" rx="6" fill="#1b2230" stroke="#2a3444" stroke-width="1"/>
+  <text x="279.8" y="59.9" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="10" font-weight="500" fill="#b8c1ce">MIT</text>
+  <text x="852" y="60" text-anchor="end" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="11" font-weight="500" fill="#6ca8f7">slowcooker648/OneClickHotspot  ↗</text>
+  <line x1="28" y1="76" x2="852" y2="76" stroke="#222935" stroke-width="1"/>
+
+  <!-- Left column -->
+  <text x="28" y="112" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="25" font-weight="700" letter-spacing="-0.6" fill="#f0f3f6">OneClickHotspot</text>
+  <text x="28" y="140" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5" fill="#9aa4b2">Free, portable one-click Windows mobile hotspot with built-in</text>
+  <text x="28" y="161" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5" fill="#9aa4b2">diagnostics and self-healing fixes. Zero installers, accounts, or</text>
+  <text x="28" y="182" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5" fill="#9aa4b2">telemetry — backed by SHA-256 verification and build provenance.</text>
+
+  <rect x="28" y="208" width="102.3" height="24" rx="6" fill="#162337" stroke="#2b4973" stroke-width="1"/>
+  <text x="79.2" y="223.6" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="10.5" font-weight="500" fill="#6ca8f7">C# / .NET 4.8</text>
+  <rect x="137.3" y="208" width="76.6" height="24" rx="6" fill="#2b1b18" stroke="#573026" stroke-width="1"/>
+  <text x="175.6" y="223.6" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="10.5" font-weight="500" fill="#e57452">Rust Core</text>
+  <rect x="220.9" y="208" width="51.0" height="24" rx="6" fill="#1b2230" stroke="#2a3444" stroke-width="1"/>
+  <text x="246.4" y="223.6" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="10.5" font-weight="500" fill="#b8c1ce">Swift</text>
+  <rect x="278.9" y="208" width="25.4" height="24" rx="6" fill="#1b2230" stroke="#2a3444" stroke-width="1"/>
+  <text x="291.6" y="223.6" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="10.5" font-weight="500" fill="#b8c1ce">C</text>
+  <rect x="311.3" y="208" width="83.0" height="24" rx="6" fill="#1b2230" stroke="#2a3444" stroke-width="1"/>
+  <text x="352.8" y="223.6" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="10.5" font-weight="500" fill="#b8c1ce">PowerShell</text>
+
+  <!-- Right architecture card -->
+  <rect x="540" y="92" width="312" height="146" rx="12" fill="#171d28" stroke="#202733" stroke-width="1"/>
+  <circle cx="556" cy="111" r="3" fill="#6ca8f7"/>
+  <text x="566" y="114.5" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="10" font-weight="600" letter-spacing="0.8" fill="#6e7887">HOTSPOT-CORE  //  TARGETS</text>
+  <line x1="554" y1="125" x2="838" y2="125" stroke="#222935" stroke-width="1"/>
+
+  <!-- Platform rows -->
+  <circle cx="560" cy="146" r="3.2" fill="#4bc08b"/>
+  <text x="572" y="150" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="600" fill="#f0f3f6">Windows</text>
+  <text x="640" y="150" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5" fill="#6e7887">C# tray + diagnostics</text>
+  <text x="836" y="150" text-anchor="end" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="10" font-weight="600" fill="#4bc08b">RELEASED</text>
+
+  <circle cx="560" cy="172" r="3.2" fill="#e57452"/>
+  <text x="572" y="176" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="600" fill="#f0f3f6">macOS</text>
+  <text x="640" y="176" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5" fill="#6e7887">Swift + Rust core</text>
+  <text x="836" y="176" text-anchor="end" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="10" font-weight="600" fill="#e57452">IN TREE</text>
+
+  <circle cx="560" cy="198" r="3.2" fill="#e57452"/>
+  <text x="572" y="202" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="600" fill="#f0f3f6">Linux</text>
+  <text x="640" y="202" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5" fill="#6e7887">C / Rust native port</text>
+  <text x="836" y="202" text-anchor="end" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="10" font-weight="600" fill="#e57452">IN TREE</text>
+
+  <line x1="554" y1="213" x2="838" y2="213" stroke="#222935" stroke-width="1"/>
+  <!-- Crisp vector check icon -->
+  <path d="M556 226.5 l2.5 2.5 4.8 -5.2" fill="none" stroke="#4bc08b" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="569" y="229" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="10" fill="#6e7887">SHA-256 checksums + gh attestation verify</text>
+</svg>

@@ -1,0 +1,91 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="290" viewBox="0 0 880 290" role="img" aria-label="JiraiRadar and Pillowfort Autonomous QA Loop">
+  <defs>
+    <clipPath id="bento-dark-clip-l">
+      <rect x="0.5" y="0.5" width="431" height="289" rx="16"/>
+    </clipPath>
+    <clipPath id="bento-dark-clip-r">
+      <rect x="448.5" y="0.5" width="431" height="289" rx="16"/>
+    </clipPath>
+    <radialGradient id="bento-dark-glow-l" cx="14%" cy="0%" r="65%">
+      <stop offset="0%" stop-color="#e582a2" stop-opacity="0.11"/>
+      <stop offset="100%" stop-color="#e582a2" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="bento-dark-glow-r" cx="14%" cy="0%" r="65%">
+      <stop offset="0%" stop-color="#4bc08b" stop-opacity="0.11"/>
+      <stop offset="100%" stop-color="#4bc08b" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <!-- Left Card: 02 JiraiRadar -->
+  <g clip-path="url(#bento-dark-clip-l)">
+    <rect x="0.5" y="0.5" width="431" height="289" rx="16" fill="#121720"/>
+    <rect x="0.5" y="0.5" width="431" height="289" fill="url(#bento-dark-glow-l)"/>
+    <rect x="24" y="0.5" width="60" height="2.5" fill="#e582a2"/>
+  </g>
+  <rect x="0.5" y="0.5" width="431" height="289" rx="16" fill="none" stroke="#262e3a" stroke-width="1"/>
+
+  <text x="24" y="32" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="10.5" font-weight="700" fill="#e582a2">02</text>
+  <text x="44" y="32" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="10.5" letter-spacing="0.8" fill="#6e7887">·  CURATION &amp; DEAL RADAR</text>
+  <rect x="337.4" y="18" width="70.6" height="21" rx="6" fill="#2b1a23" stroke="#593044" stroke-width="1"/>
+  <g transform="translate(345.4, 22.5)" fill="none" stroke="#e582a2" stroke-width="1.25" stroke-linecap="round"><rect x="1" y="5" width="7" height="5.2" rx="1.2"/><path d="M2.5 5V3.3a2 2 0 0 1 4 0V5"/></g>
+  <text x="359.4" y="31.7" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="9.5" font-weight="500" fill="#e582a2">PRIVATE</text>
+  <line x1="24" y1="48" x2="408" y2="48" stroke="#222935" stroke-width="1"/>
+
+  <text x="24" y="82" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="22" font-weight="700" letter-spacing="-0.5" fill="#f0f3f6">JiraiRadar</text>
+  <text x="24" y="104" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" fill="#6e7887">Local-first J-fashion deal radar &amp; shared taste ML</text>
+  <line x1="24" y1="118" x2="408" y2="118" stroke="#222935" stroke-width="1"/>
+
+  <circle cx="28" cy="138" r="2.2" fill="#e582a2"/>
+  <text x="40" y="142" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" fill="#9aa4b2">Watches Depop, Vinted, Poshmark &amp; eBay (33 brands)</text>
+  <circle cx="28" cy="163" r="2.2" fill="#e582a2"/>
+  <text x="40" y="167" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" fill="#9aa4b2">Huber-IRLS pricing, AppealMLP &amp; OpenCLIP/OCR</text>
+  <circle cx="28" cy="188" r="2.2" fill="#e582a2"/>
+  <text x="40" y="192" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" fill="#9aa4b2">PySide6 desktop + Next.js 15 shared-taste web UI</text>
+  <circle cx="28" cy="213" r="2.2" fill="#e582a2"/>
+  <text x="40" y="217" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" fill="#9aa4b2">Discord alerts with Watch, Pass &amp; label checks</text>
+  <rect x="24" y="244" width="53.6" height="23" rx="6" fill="#2b1a23" stroke="#593044" stroke-width="1"/>
+  <text x="50.8" y="258.9" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="10" font-weight="500" fill="#e582a2">Python</text>
+  <rect x="83.6" y="244" width="59.7" height="23" rx="6" fill="#1b2230" stroke="#2a3444" stroke-width="1"/>
+  <text x="113.4" y="258.9" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="10" font-weight="500" fill="#b8c1ce">PySide6</text>
+  <rect x="149.3" y="244" width="78.0" height="23" rx="6" fill="#1b2230" stroke="#2a3444" stroke-width="1"/>
+  <text x="188.3" y="258.9" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="10" font-weight="500" fill="#b8c1ce">Next.js 15</text>
+  <rect x="233.3" y="244" width="78.0" height="23" rx="6" fill="#1b2230" stroke="#2a3444" stroke-width="1"/>
+  <text x="272.3" y="258.9" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="10" font-weight="500" fill="#b8c1ce">TypeScript</text>
+  <rect x="317.3" y="244" width="65.8" height="23" rx="6" fill="#1b2230" stroke="#2a3444" stroke-width="1"/>
+  <text x="350.2" y="258.9" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="10" font-weight="500" fill="#b8c1ce">ML / OCR</text>
+
+  <!-- Right Card: 03 Autonomous QA Loop -->
+  <g clip-path="url(#bento-dark-clip-r)">
+    <rect x="448.5" y="0.5" width="431" height="289" rx="16" fill="#121720"/>
+    <rect x="448.5" y="0.5" width="431" height="289" fill="url(#bento-dark-glow-r)"/>
+    <rect x="472" y="0.5" width="60" height="2.5" fill="#4bc08b"/>
+  </g>
+  <rect x="448.5" y="0.5" width="431" height="289" rx="16" fill="none" stroke="#262e3a" stroke-width="1"/>
+
+  <text x="472" y="32" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="10.5" font-weight="700" fill="#4bc08b">03</text>
+  <text x="492" y="32" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="10.5" letter-spacing="0.8" fill="#6e7887">·  AGENTIC QA HARNESS</text>
+  <rect x="797.4" y="18" width="58.6" height="21" rx="6" fill="#132922" stroke="#245443" stroke-width="1"/>
+  <text x="826.7" y="31.7" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="9.5" font-weight="500" fill="#4bc08b">R&amp;D LAB</text>
+  <line x1="472" y1="48" x2="856" y2="48" stroke="#222935" stroke-width="1"/>
+
+  <text x="472" y="82" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="22" font-weight="700" letter-spacing="-0.5" fill="#f0f3f6">Pillowfort QA Loop</text>
+  <text x="472" y="104" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" fill="#6e7887">Autonomous build, playtest &amp; regression loop</text>
+  <line x1="472" y1="118" x2="856" y2="118" stroke="#222935" stroke-width="1"/>
+
+  <circle cx="476" cy="138" r="2.2" fill="#4bc08b"/>
+  <text x="488" y="142" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" fill="#9aa4b2">Targets both Hollowroot Clash &amp; Mushroom Game</text>
+  <circle cx="476" cy="163" r="2.2" fill="#4bc08b"/>
+  <text x="488" y="167" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" fill="#9aa4b2">Controller dispatches parallel browser QA agents</text>
+  <circle cx="476" cy="188" r="2.2" fill="#4bc08b"/>
+  <text x="488" y="192" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" fill="#9aa4b2">Audits gameplay, frame hitches &amp; 360–1440px UI</text>
+  <circle cx="476" cy="213" r="2.2" fill="#4bc08b"/>
+  <text x="488" y="217" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" fill="#9aa4b2">Merges real playtests into ranked fix rounds</text>
+  <rect x="472" y="244" width="53.6" height="23" rx="6" fill="#132922" stroke="#245443" stroke-width="1"/>
+  <text x="498.8" y="258.9" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="10" font-weight="500" fill="#4bc08b">Agents</text>
+  <rect x="531.6" y="244" width="78.0" height="23" rx="6" fill="#1b2230" stroke="#2a3444" stroke-width="1"/>
+  <text x="570.6" y="258.9" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="10" font-weight="500" fill="#b8c1ce">Browser QA</text>
+  <rect x="615.6" y="244" width="114.6" height="23" rx="6" fill="#1b2230" stroke="#2a3444" stroke-width="1"/>
+  <text x="672.9" y="258.9" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="10" font-weight="500" fill="#b8c1ce">Hollowroot Clash</text>
+  <rect x="736.2" y="244" width="96.3" height="23" rx="6" fill="#1b2230" stroke="#2a3444" stroke-width="1"/>
+  <text x="784.4" y="258.9" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="10" font-weight="500" fill="#b8c1ce">Mushroom Game</text>
+</svg>
